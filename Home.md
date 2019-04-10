@@ -6,18 +6,20 @@ Useful for looking up unfamiliar terms used in technical documentation, user gui
 
 ## Proposed Technologies
 
-React
-CSS modules
-GraphQL
-NodeJS
-JSON
-Gatsby
+* React
+* CSS modules
+* GraphQL
+* NodeJS
+* JSON
+* Gatsby
 
 ## MVP features
 
-Easy to contribute new/updated content
-Mobile first
-Navigation
-Search
-Filtering
-Public API
+* Easy to contribute new/updated content
+* Mobile first
+* Navigation
+* Search
+* Filtering
+* Public API
+* Linked documentation 
+* Related terms
