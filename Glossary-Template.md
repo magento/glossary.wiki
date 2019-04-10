@@ -14,27 +14,45 @@ The Magento Glossary uses a markdown template for term definitions and frontmatt
 Template:
 ```
 ---
-title: 
+title: "Term Name"
 word-class:
+  - "noun"
+  - "verb"
+  - "adjective"
 tags:
+  - "tag-name"
 synonyms:
+  - "Another Word"
 related-terms:
+  - "name-of-term-file"
 read-more:
+  - label: "Name of doc page"
+    url: https://devdocs.magento.com
 ---
 
 ```
 
-Example:
+Example for Magento Admin:
 ```
 ---
-title: product
-word-class: noun
-tags: Product
-synonyms:
-related-terms: simple-product, configurable-product, bundled-product, virtual-product
-read-more: [Inventory Management](https://docs.magento.com/m2/ee/user_guide/catalog/inventory-management.html)
+  title: "Magento Admin"
+  wordClasses: 
+    - "noun"
+  tags: 
+    - "magento-software"
+  synonyms: 
+    - "Admin"
+    - "Admin Panel"
+    - "backend"
+    - "Administration Interface"
+    - "Admin UI"
+  relatedTerms: 
+    - "admin"
+  readMore: 
+    - label: Magento User Guide
+      url: https://docs.magento.com/m2/ce/user_guide/getting-started.html
 ---
-Products are the items and services you sell through your store front. These product types include simple, configuration, 
+The password-protected back office of your store where orders, catalog, content, and configurations are managed. Users access the Magento Admin to manage the store, including products, orders, shipments, CMS content, design of the storefront, customer information, etc. Magento users have an associated role with permissions that controls access to features, options, and capabilities.
 ```
 
 ## Tag Reference
