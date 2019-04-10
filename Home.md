@@ -1,1 +1,1 @@
-Welcome to the glossary wiki!
+Welcome to the gatsby-glossary-app wiki!
