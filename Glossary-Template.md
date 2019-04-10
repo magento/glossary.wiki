@@ -61,7 +61,7 @@ that controls access to features, options, and capabilities.
 
 ## Tag Reference
 
-To ensure all terms correctly group together without variations of a tag spelling, etc, we have a curated list of tags to use. All tags are saved to `tag-list.json` in the repository. 
+To ensure all terms correctly group together without variations of a tag spelling, etc, we have a curated list of tags to use. All tags are saved to [`tag-list.json`](https://github.com/jcalcaben/gatsby-glossary-app/blob/master/src/static/tag-list.json). Request tag additions before editing and adding to this file.
 
 List of tags:
 * Business
