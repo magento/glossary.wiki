@@ -17,6 +17,7 @@ Template:
 title: 
 word-class:
 tags:
+synonyms:
 related-terms:
 read-more:
 ---
@@ -29,10 +30,11 @@ Example:
 title: product
 word-class: noun
 tags: Product
+synonyms:
 related-terms: simple-product, configurable-product, bundled-product, virtual-product
 read-more: [Inventory Management](https://docs.magento.com/m2/ee/user_guide/catalog/inventory-management.html)
 ---
-
+Blah blah will put something here later
 ```
 
 ## Tag Reference
