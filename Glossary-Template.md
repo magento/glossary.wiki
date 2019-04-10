@@ -34,11 +34,22 @@ synonyms:
 related-terms: simple-product, configurable-product, bundled-product, virtual-product
 read-more: [Inventory Management](https://docs.magento.com/m2/ee/user_guide/catalog/inventory-management.html)
 ---
-Blah blah will put something here later
+Products are the items and services you sell through your store front. These product types include simple, configuration, 
 ```
 
 ## Tag Reference
 
-To ensure all terms correctly group together without variations of a tag spelling, etc, we have a curated list of tags to use. All tags are saved to (file name & link) in the repository. 
+To ensure all terms correctly group together without variations of a tag spelling, etc, we have a curated list of tags to use. All tags are saved to `tag-list.json` in the repository. 
 
 List of tags:
+* Business
+* Cloud
+* Customer
+* Design
+* Inventory
+* Magento Software
+* Marketing
+* Order
+* Pricing
+* Product
+* Programming
