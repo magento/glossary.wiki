@@ -8,7 +8,7 @@ The Magento Glossary uses a markdown template for term definitions and frontmatt
 | `word-class` | Type for the term: adjective, noun, verb. Comma delimited list. | `wordClasses` using adj, v, n. Recommend changing to adjective, noun, verb for better translation and ESL. |
 | `tags:` | Taxonomy through grouping by tag (comma delimited list). Use tags provided in the Tags Reference to ensure all terms correctly group together. | `contentTags` value |
 | `synonyms:` | List of synonyms (comma delimited) to aid with searches (Algolia). This does not display in the output. | `synonyms` value |
-| `related-terms:` | The markdown file name for another term in this glossary. For example 'inventory` to add a link for `inventory.md` to this term. A term .md file must be in the repo to link. |  |
+| `related-terms:` | The markdown file name for another term in this glossary. For example 'inventory` to add a link for `inventory.md` to this term. A term .md file must be in the repo to link. | `referenceLinks` |
 | `read-more:` | Full URL links to matching Documentation, Wiki pages, Repos, etc. | n/a |
 
 Template:
