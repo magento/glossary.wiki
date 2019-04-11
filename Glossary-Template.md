@@ -61,7 +61,7 @@ that controls access to features, options, and capabilities.
 
 ## Tag Reference
 
-To ensure all terms correctly group together without variations of a tag spelling, etc, we have a curated list of tags to use. All tags are saved to [`tag-list.json`](https://github.com/jcalcaben/gatsby-glossary-app/blob/master/src/static/tag-list.json). Request tag additions before editing and adding to this file.
+To ensure all terms correctly group together without variations of a tag spelling, etc, we have a curated list of tags to use. All tags are saved to [`tag-list.json`](https://github.com/jcalcaben/gatsby-glossary-app/blob/master/src/static/tag-list.json) (we use `slug` for tags). Please request tag additions before editing or adding to this file.
 
 :exclamation: Every term should have at least 1 tag. Terms can support multiple tags.
 
@@ -80,16 +80,14 @@ Example:
 
 List of tags:
 
-| Tag in glossary | Tag in markdown | 
-| :--- |  :--- |
-| Business | `business` |
-| Cloud | `cloud` |
-| Customer | `customer` |
-| Design | `design` |
-| Inventory | `inventory` |
-| Magento Software | `magento-software` | 
-| Marketing | `marketing` |
-| Order | `order` |
-| Pricing | `pricing` |
-| Product | `product` | 
-| Programming | `programming` |
+* business
+* cloud
+* customer
+* design
+* inventory
+* magento-software
+* marketing
+* order
+* pricing
+* product
+* programming
