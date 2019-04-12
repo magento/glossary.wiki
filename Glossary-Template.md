@@ -9,7 +9,6 @@ The Magento Glossary uses a markdown template for term definitions and frontmatt
 | `tags:` | Taxonomy through grouping by tag. Use tags provided in the Tags Reference to ensure all terms correctly group together. | Yes |
 | `synonyms:` | List of synonyms (comma delimited) to aid with searches (Algolia). This does not display in the output. | No |
 | `related-terms:` | The markdown file name for another term in this glossary. For example 'magento-admin` adds a link to `magento-admin.md` to this term. A term .md file must be in the repo to link. | No |
-| `read-more:` | Full URL links to matching Documentation, Wiki pages, Repos, etc.  | No |
 
 Template:
 ```
@@ -25,11 +24,10 @@ synonyms:
   - "Another Word"
 related-terms:
   - "name-of-term-file"
-read-more:
-  - label: "Name of doc page"
-    url: https://devdocs.magento.com
 ---
 Definition.
+
+Learn more: [Page](link)
 ```
 
 Example for Magento Admin:
@@ -48,15 +46,14 @@ Example for Magento Admin:
     - "Admin UI"
   relatedTerms: 
     - "admin"
-  readMore: 
-    - label: Magento User Guide
-      url: https://docs.magento.com/m2/ce/user_guide/getting-started.html
 ---
 The password-protected back office of your store where orders, catalog, content, 
 and configurations are managed. Users access the Magento Admin to manage the store, 
 including products, orders, shipments, CMS content, design of the storefront, 
 customer information, etc. Magento users have an associated role with permissions 
 that controls access to features, options, and capabilities.
+
+Learn more: [Magento User Guide](https://docs.magento.com/m2/ce/user_guide/getting-started.html)
 ```
 
 ## Tag Reference
