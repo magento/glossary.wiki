@@ -4,7 +4,7 @@ An online glossary application listing the definition of terms used throughout t
 
 Useful for looking up unfamiliar terms used in technical documentation, user guides, presentations, etc.
 
-## Proposed Technologies
+## Technologies
 
 * React
 * CSS modules
@@ -12,6 +12,7 @@ Useful for looking up unfamiliar terms used in technical documentation, user gui
 * NodeJS
 * JSON
 * Gatsby
+* Markdown
 
 ## MVP features
 
@@ -21,5 +22,15 @@ Useful for looking up unfamiliar terms used in technical documentation, user gui
 * Search
 * Filtering
 * Public API
-* Linked documentation 
+* Linked documentation
 * Related terms
+
+![](https://raw.githubusercontent.com/wiki/jcalcaben/gatsby-glossary-app/images/hackathon.png)
+
+![](https://raw.githubusercontent.com/wiki/jcalcaben/gatsby-glossary-app/images/homepage-desktop.png)
+:--:
+*Homepage*
+
+![](https://raw.githubusercontent.com/wiki/jcalcaben/gatsby-glossary-app/images/tag-group.png)
+:--:
+*Tag Group*
