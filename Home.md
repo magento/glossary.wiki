@@ -1,5 +1,4 @@
 Welcome to the Magento Glossary project - part of Hackathon 2019!
-![](https://raw.githubusercontent.com/wiki/jcalcaben/gatsby-glossary-app/images/hackathon.png)
 
 An online glossary application listing the definition of terms used throughout the Magento ecosytem.
 
@@ -26,6 +25,7 @@ Useful for looking up unfamiliar terms used in technical documentation, user gui
 * Linked documentation
 * Related terms
 
+![](https://raw.githubusercontent.com/wiki/jcalcaben/gatsby-glossary-app/images/hackathon.png)
 
 ![](https://raw.githubusercontent.com/wiki/jcalcaben/gatsby-glossary-app/images/homepage-desktop.png)
 :--:
