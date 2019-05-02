@@ -2,7 +2,7 @@
 
 The Glossary is open to Community contributions. We welcome terms, acronyms, concepts, etc. to help merchants, developers, QA, and marketing better understand Magento technologies, concepts, features, jargon, etc.
 
-See [CONTRIBUTING](https://github.com/jcalcaben/gatsby-glossary-app/blob/master/.github/CONTRIBUTING.md) for complete details.
+See [CONTRIBUTING](https://github.com/magento/glossary/blob/master/.github/CONTRIBUTING.md) for complete details.
 
 1. Fork, branch, and start writing terms in markdown (.md) files.
 2. Create PRs for review.
@@ -10,7 +10,7 @@ See [CONTRIBUTING](https://github.com/jcalcaben/gatsby-glossary-app/blob/master/
 
 ### Write definitions!
 
-See the [Glossary template](https://github.com/jcalcaben/gatsby-glossary-app/wiki/Glossary-Template) for full details and look over existing terms.
+See the [Glossary template](https://github.com/magento/glossary/wiki/Glossary-Template) for full details and look over existing terms.
 
 * Always include a term, tag.
 * Always use the template.
@@ -25,14 +25,14 @@ See the [Glossary template](https://github.com/jcalcaben/gatsby-glossary-app/wik
 
 As you save terms, the output for that content rebuilds
 
-![](https://raw.githubusercontent.com/wiki/jcalcaben/gatsby-glossary-app/images/homepage-desktop.png)
+![](https://raw.githubusercontent.com/wiki/magento/glossary/images/homepage-desktop.png)
 :--:
 *Homepage*
 
-![](https://raw.githubusercontent.com/wiki/jcalcaben/gatsby-glossary-app/images/tag-group.png)
+![](https://raw.githubusercontent.com/wiki/magento/glossary/images/tag-group.png)
 :--:
 *Tag Group*
 
 ## Enter issues
 
-Writer or enter an issue to [update](https://github.com/jcalcaben/gatsby-glossary-app/issues/new?template=ISSUE.md) existing terms or suggest [new ones](https://github.com/jcalcaben/gatsby-glossary-app/issues/new?template=NEW_TERM.md).
+Writer or enter an issue to [update](https://github.com/magento/glossary/issues/new?template=ISSUE.md) existing terms or suggest [new ones](https://github.com/magento/glossary/issues/new?template=NEW_TERM.md).
