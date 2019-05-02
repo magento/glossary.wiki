@@ -58,7 +58,7 @@ Learn more: [Magento User Guide](https://docs.magento.com/m2/ce/user_guide/getti
 
 ## Tag Reference
 
-To ensure all terms correctly group together without variations of a tag spelling, etc, we have a curated list of tags to use. All tags are saved to [`tag-list.json`](https://github.com/jcalcaben/gatsby-glossary-app/blob/master/src/static/tag-list.json) (we use `slug` for tags). Please request tag additions before editing or adding to this file.
+To ensure all terms correctly group together without variations of a tag spelling, etc, we have a curated list of tags to use. All tags are saved to [`tag-list.json`](https://github.com/magento/glossary/blob/master/src/static/tag-list.json) (we use `slug` for tags). Please request tag additions before editing or adding to this file.
 
 :exclamation: Every term should have at least 1 tag. Terms can support multiple tags.
 
