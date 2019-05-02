@@ -25,12 +25,12 @@ Useful for looking up unfamiliar terms used in technical documentation, user gui
 * Linked documentation
 * Related terms
 
-![](https://raw.githubusercontent.com/wiki/jcalcaben/gatsby-glossary-app/images/hackathon.png)
+![](https://raw.githubusercontent.com/wiki/magento/glossary/images/hackathon.png)
 
-![](https://raw.githubusercontent.com/wiki/jcalcaben/gatsby-glossary-app/images/homepage-desktop.png)
+![](https://raw.githubusercontent.com/wiki/magento/glossary/images/homepage-desktop.png)
 :--:
 *Homepage*
 
-![](https://raw.githubusercontent.com/wiki/jcalcaben/gatsby-glossary-app/images/tag-group.png)
+![](https://raw.githubusercontent.com/wiki/magento/glossary/images/tag-group.png)
 :--:
 *Tag Group*
