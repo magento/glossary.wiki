@@ -1,4 +1,4 @@
-Welcome to the Magento Glossary project - part of Hackathon 2019!
+Welcome to the Magento Glossary project
 
 An online glossary application listing the definition of terms used throughout the Magento ecosytem.
 
